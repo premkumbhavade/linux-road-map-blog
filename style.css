@@ -1,0 +1,535 @@
+
+/* Global Colour Variables */
+
+:root {
+    color-scheme: light;
+    --bg: #fff;
+    --fg: #14213d;
+    --mut: #596177;
+    --line: #d5e6e4;
+    --soft: #eef7f6;
+    --acc: #0b6e69;
+    --on: #fff;
+    --cta: #16794a;
+    --foot: #fff;
+}
+
+
+/* Box Sizing for All Elements */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+
+/* Website Body and Font */
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+
+/* Anchor Tag Colour */
+
+a {
+    color: var(--acc);
+}
+
+
+/* Main Website Container */
+
+.wrap {
+    max-width: 1180px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+
+/* Navigation Bar Section */
+
+header {
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    z-index: 2;
+}
+
+
+/* Navigation Bar Layout */
+
+header .wrap {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    min-height: 60px;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+
+/* Navigation Bar Links */
+
+header a {
+    text-decoration: none;
+    color: var(--fg);
+    font-size: 14px;
+}
+
+
+/* Navigation Bar Hover Effect */
+
+header .nav:hover {
+    color: var(--acc);
+}
+
+
+/* Website Logo and Name */
+
+header .logo {
+    font-weight: 800;
+    font-size: 20px;
+    margin-right: auto;
+}
+
+
+/* Button Design */
+
+.btn,
+header .btn {
+    display: inline-block;
+    background: var(--acc);
+    color: var(--on);
+    border: 0;
+    border-radius: 24px;
+    padding: 9px 18px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* Button Hover Effect */
+
+.btn:hover,
+header .btn:hover {
+    background: #084f4b;
+}
+
+
+/* Hero Section Layout */
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 32px;
+    align-items: center;
+    background: var(--soft);
+    border-radius: 16px;
+    padding: 24px;
+    margin-top: 24px;
+    margin-bottom: 28px;
+}
+
+
+/* Hero Image Container */
+
+.hero-image {
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* Linux Image Design */
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+
+/* Main Website Heading */
+
+h1 {
+    font-size: clamp(30px, 4.4vw, 48px);
+    line-height: 1.15;
+    margin: 14px 0;
+}
+
+
+/* Section Headings */
+
+h2 {
+    font-size: 26px;
+    line-height: 1.3;
+    margin: 36px 0 10px;
+}
+
+
+/* Subheadings */
+
+h3 {
+    font-size: 18px;
+    margin: 20px 0 4px;
+    color: var(--acc);
+}
+
+
+/* Left Border of Main Section Headings */
+
+main h2 {
+    border-left: 5px solid var(--acc);
+    padding-left: 12px;
+}
+
+
+/* Author Name and Date */
+
+.meta {
+    color: var(--mut);
+    font-size: 14px;
+}
+
+
+/* Social Media Sharing Layout */
+
+.share-bar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+/* Social Media Button Design */
+
+.share-bar button {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    background: white;
+    color: black;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* Social Media Button Hover Effect */
+
+.share-bar button:hover {
+    background: var(--acc);
+    color: white;
+}
+
+
+/* Reading Time */
+
+.read-time {
+    color: var(--mut);
+    font-size: 15px;
+}
+
+
+/* Three Column Layout */
+
+.cols {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr) 260px;
+    gap: 32px;
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+}
+
+
+/* Main Content */
+
+main {
+    min-width: 0;
+}
+
+
+/* Left and Right Sidebar Design */
+
+aside > div {
+    position: sticky;
+    top: 80px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px;
+}
+
+
+/* Table of Contents Numbered List */
+
+aside ol {
+    padding-left: 18px;
+    margin: 8px 0 0;
+    font-size: 14px;
+}
+
+
+/* Contents List Spacing */
+
+aside li {
+    margin: 8px 0;
+}
+
+
+/* Contents Navigation Links */
+
+aside li a {
+    color: var(--fg);
+    text-decoration: none;
+}
+
+
+/* Contents Hover Effect */
+
+aside li a:hover {
+    color: var(--acc);
+}
+
+
+/* Linux Commands Background Box */
+
+pre {
+    background: var(--soft);
+    padding: 14px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: 13px;
+}
+
+
+/* Linux Commands Font Style */
+
+code {
+    font-family: ui-monospace, monospace;
+}
+
+
+/* Frequently Asked Questions Section */
+
+details {
+    border-bottom: 1px solid var(--line);
+    padding: 12px 0;
+}
+
+
+/* Clickable FAQ Questions */
+
+summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+/* FAQ Hover Effect */
+
+summary:hover {
+    color: var(--acc);
+}
+
+
+/* Practice Checklist Section */
+
+.practice-box {
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+
+/* Practice Checklist Text */
+
+.practice-box p {
+    font-size: 16px;
+    margin: 15px 0;
+}
+
+
+/* Practice Checklist Checkboxes */
+
+.practice-box input {
+    width: auto;
+    accent-color: var(--acc);
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+
+/* Clickable Checklist Labels */
+
+.practice-box label {
+    cursor: pointer;
+}
+
+
+/* Contact Sidebar Section */
+
+.contact-box {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+
+/* Contact Section Heading */
+
+.contact-box b {
+    font-size: 20px;
+    color: var(--fg);
+}
+
+
+/* Contact Form Layout */
+
+.contact-box form {
+    margin-top: 15px;
+}
+
+
+/* Contact Form Input and Message Box */
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--soft);
+    color: var(--fg);
+    font-family: inherit;
+    font-size: 14px;
+}
+
+
+/* Contact Form Focus Effect */
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+    outline: 1px solid var(--acc);
+}
+
+
+/* Message Box Resize */
+
+.contact-box textarea {
+    resize: vertical;
+}
+
+
+/* Contact Form Send Message Button */
+
+.contact-box .btn {
+    width: 100%;
+    background: var(--acc);
+    color: white;
+    cursor: pointer;
+}
+
+
+/* Send Message Button Hover Effect */
+
+.contact-box .btn:hover {
+    background: #084f4b;
+}
+
+
+/* Footer Section */
+
+footer {
+    background: var(--foot);
+    color: var(--mut);
+    border-top: 1px solid var(--line);
+    margin-top: 48px;
+    padding: 32px 0;
+    font-size: 14px;
+}
+
+
+/* Responsive Design for Mobile and Tablet */
+
+@media (max-width: 900px) {
+
+    .hero,
+    .cols {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    aside > div {
+        position: static;
+    }
+
+    header .nav {
+        display: none;
+    }
+
+    .hero-image img {
+        height: auto;
+    }
+}
+
+
+/* Responsive Design for Small Mobile Screens */
+
+@media (max-width: 480px) {
+
+    .wrap {
+        padding: 0 12px;
+    }
+
+    .hero {
+        padding: 16px;
+        gap: 20px;
+    }
+
+    header .logo {
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
+
+
+/* Reduced Motion Setting */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+}

@@ -1,0 +1,571 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Linux Roadmap 2026</title>
+
+    <meta name="description"
+        content="A 10-week Linux learning roadmap for beginners, covering skills, commands, projects and FAQs.">
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar Section -->
+
+    <header>
+        <div class="wrap">
+
+            <a class="logo" href="#home">Prem Kumbhavade</a>
+            <a class="nav" href="#skills">Skills</a>
+            <a class="nav" href="#commands">Commands</a>
+            <a class="nav" href="#projects">Projects</a>
+            <a class="btn" href="#faq">FAQs</a>
+
+        </div>
+    </header>
+
+    <!-- Home Section -->
+
+    <div class="wrap" id="home">
+
+        <!-- Hero Section -->
+
+        <div class="hero">
+
+            <!-- Left Side Content -->
+
+            <div>
+
+                <h1>Linux Roadmap 2026: Essential Skills, Commands and Projects</h1>
+
+                <p class="meta">
+                    Written by <b>Prem Kumbhavade</b>
+                    <br>
+                    Updated 16 December 2026
+                </p>
+
+                <!-- Social Media Sharing Section -->
+
+                <div class="share-bar">
+
+                    <button type="button" aria-label="Share on X"
+                        onclick="shareX()">𝕏</button>
+
+                    <button type="button" aria-label="Share on LinkedIn"
+                        onclick="shareLinkedIn()">in</button>
+
+                    <button type="button" aria-label="Share by email"
+                        onclick="shareEmail()">✉</button>
+
+                    <button type="button" aria-label="Copy link"
+                        onclick="copyLink()">🔗</button>
+
+                    <button type="button" aria-label="More sharing options"
+                        onclick="moreShare()">•••</button>
+
+                    <span class="read-time">· 4 min read</span>
+
+                </div>
+
+                <!-- ChatGPT Button -->
+
+                <a class="btn"
+                    href="https://chatgpt.com/?q=Summarize%20a%20beginner%20Linux%20roadmap"
+                    target="_blank" rel="noopener">
+                    Summarize with ChatGPT
+                </a>
+
+            </div>
+
+            <!-- Right Side Image -->
+
+            <div class="hero-image">
+
+                <img src="linux.jpg" alt="Linux Roadmap">
+
+            </div>
+
+        </div>
+
+        <!-- Three Column Layout -->
+
+        <div class="cols">
+
+            <!-- Left Sidebar - Table of Contents -->
+
+            <aside>
+                <div>
+
+                    <b>Contents</b>
+
+                    <ol>
+                        <li><a href="#skills">Essential skills</a></li>
+                        <li><a href="#commands">Commands</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#next">What comes next</a></li>
+                        <li><a href="#learn">What you will learn</a></li>
+                        <li><a href="#faq">FAQs</a></li>
+                        <li><a href="#practice">Practice checklist</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ol>
+
+                </div>
+            </aside>
+
+            <!-- Main Content Section -->
+
+            <main>
+
+                <!-- Introduction -->
+
+                <p>
+                    Linux runs much of the world's servers, cloud platforms
+                    and containers. This roadmap takes a beginner from the
+                    first terminal command to small real projects.
+                    At about one hour a day, plan on roughly 10 weeks.
+                </p>
+
+                <!-- Essential Skills Section -->
+
+                <section id="skills">
+
+                    <h2>Essential skills</h2>
+
+                    <!-- Weeks 1 and 2 -->
+
+                    <article>
+
+                        <h3>Weeks 1–2: Terminal and files</h3>
+
+                        <p>
+                            Install Ubuntu or Fedora in a virtual machine
+                            (or WSL on Windows). Learn the folder tree,
+                            paths and a text editor such as nano or Vim.
+                        </p>
+
+                    </article>
+
+                    <!-- Weeks 3 and 4 -->
+
+                    <article>
+
+                        <h3>Weeks 3–4: Users and permissions</h3>
+
+                        <p>
+                            Understand users, groups, ownership,
+                            <code>sudo</code> and read, write and execute
+                            permissions.
+                        </p>
+
+                    </article>
+
+                    <!-- Weeks 5 and 6 -->
+
+                    <article>
+
+                        <h3>Weeks 5–6: Processes, packages and services</h3>
+
+                        <p>
+                            Install software, watch running processes,
+                            manage services with systemd and read logs.
+                        </p>
+
+                    </article>
+
+                    <!-- Weeks 7 and 8 -->
+
+                    <article>
+
+                        <h3>Weeks 7–8: Networking and Bash</h3>
+
+                        <p>
+                            Learn IP addresses, ports, DNS and SSH,
+                            then automate repeated tasks with shell scripts.
+                        </p>
+
+                    </article>
+
+                </section>
+
+                <!-- Linux Commands Section -->
+
+                <section id="commands">
+
+                    <h2>Commands to practise</h2>
+
+                    <!-- Files and Search Commands -->
+
+                    <article>
+
+                        <h3>Files and search</h3>
+
+                        <p>Move around and find things.</p>
+
+                        <pre><code>pwd
+ls -la
+cd /var/log
+cp notes.txt backup.txt
+find . -name "*.txt"
+grep -i "error" app.log</code></pre>
+
+                    </article>
+
+                    <!-- Permissions and Processes -->
+
+                    <article>
+
+                        <h3>Permissions and processes</h3>
+
+                        <p>Control access and see what is running.</p>
+
+                        <pre><code>chmod u+x script.sh
+sudo chown user:user file.txt
+ps aux
+top
+kill PID</code></pre>
+
+                    </article>
+
+                    <!-- System and Network Commands -->
+
+                    <article>
+
+                        <h3>System and network</h3>
+
+                        <p>
+                            Package commands below are for Ubuntu
+                            and Debian; Fedora uses dnf.
+                        </p>
+
+                        <pre><code>sudo apt update
+sudo apt install nginx
+systemctl status nginx
+journalctl -u nginx
+df -h
+ip a
+ssh user@server</code></pre>
+
+                    </article>
+
+                </section>
+
+                <!-- Projects Section -->
+
+                <section id="projects">
+
+                    <h2>Weeks 9–10: Projects</h2>
+
+                    <!-- Project 1 -->
+
+                    <article>
+
+                        <h3>1. Backup script</h3>
+
+                        <p>
+                            Compress a folder with a dated filename
+                            and schedule it with cron.
+                        </p>
+
+                        <pre><code>#!/usr/bin/env bash
+set -euo pipefail
+mkdir -p "$HOME/backups"
+tar -czf "$HOME/backups/docs-$(date +%F).tar.gz" -C "$HOME" Documents</code></pre>
+
+                    </article>
+
+                    <!-- Project 2 -->
+
+                    <article>
+
+                        <h3>2. Web server</h3>
+
+                        <p>
+                            Host a page with Nginx in your virtual
+                            machine and check its logs.
+                        </p>
+
+                    </article>
+
+                    <!-- Project 3 -->
+
+                    <article>
+
+                        <h3>3. Secure remote login</h3>
+
+                        <p>
+                            Set up SSH keys, turn off password login
+                            once keys work, and enable a firewall.
+                        </p>
+
+                    </article>
+
+                </section>
+
+                <!-- What Comes Next Section -->
+
+                <section id="next">
+
+                    <h2>Which step comes next?</h2>
+
+                    <p>
+                        Move on to Git, Docker and a cloud platform.
+                        These are common next steps towards system
+                        administration and DevOps roles.
+                    </p>
+
+                </section>
+
+                <!-- Learning Outcomes Section -->
+
+                <section id="learn">
+
+                    <h2>What will you learn from this roadmap?</h2>
+
+                    <ul>
+                        <li><b>Confidence:</b> work comfortably in a terminal</li>
+                        <li><b>Administration:</b> manage users, software and services</li>
+                        <li><b>Automation:</b> write simple Bash scripts</li>
+                        <li><b>Portfolio:</b> three projects you can explain</li>
+                    </ul>
+
+                </section>
+
+                <!-- Frequently Asked Questions Section -->
+
+                <section id="faq">
+
+                    <h2>Frequently asked questions</h2>
+
+                    <details>
+
+                        <summary>
+                            Which distribution should a beginner use?
+                        </summary>
+
+                        <p>
+                            Ubuntu and Fedora are both good starting points.
+                        </p>
+
+                    </details>
+
+                    <details>
+
+                        <summary>
+                            Do I need to know programming?
+                        </summary>
+
+                        <p>
+                            No. You will learn basic scripting along the way.
+                        </p>
+
+                    </details>
+
+                    <details>
+
+                        <summary>
+                            Can I learn Linux on Windows?
+                        </summary>
+
+                        <p>
+                            Yes, with WSL or a virtual machine.
+                        </p>
+
+                    </details>
+
+                </section>
+
+                <!-- Practice Checklist Section -->
+
+                <section id="practice">
+
+                    <h2>Practice checklist</h2>
+
+                    <div class="practice-box">
+
+                        <p>
+                            <label>
+                                <input type="checkbox"> Install a distro
+                            </label>
+                        </p>
+
+                        <p>
+                            <label>
+                                <input type="checkbox"> Use 20 commands
+                            </label>
+                        </p>
+
+                        <p>
+                            <label>
+                                <input type="checkbox"> Write a script
+                            </label>
+                        </p>
+
+                        <p>
+                            <label>
+                                <input type="checkbox"> Finish 3 projects
+                            </label>
+                        </p>
+
+                    </div>
+
+                </section>
+
+            </main>
+
+            <!-- Right Sidebar - Contact Section -->
+
+            <aside>
+
+                <div class="contact-box" id="contact">
+
+                    <b>Contact Me</b>
+
+                    <form id="f">
+
+                        <input type="text" name="n"
+                            placeholder="Your name"
+                            aria-label="Your name" required>
+
+                        <input type="email" name="e"
+                            placeholder="Your email"
+                            aria-label="Your email" required>
+
+                        <textarea name="m" rows="4"
+                            placeholder="Message"
+                            aria-label="Message" required></textarea>
+
+                        <button class="btn" type="submit">
+                            Send Message
+                        </button>
+
+                    </form>
+
+                    <p class="meta">
+                        Opens your email app. Press send there.
+                    </p>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </div>
+
+    <!-- Footer Section -->
+
+    <footer>
+
+        <div class="wrap">
+
+            <b>Prem Kumbhavade</b>
+
+            <p>
+                <small>
+                    Timelines are estimates for guidance only.
+                </small>
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript Section -->
+
+    <script>
+
+        // Share on X
+
+        function shareX() {
+            window.open(
+                "https://twitter.com/intent/tweet?url=" +
+                encodeURIComponent(location.href),
+                "_blank", "noopener,noreferrer"
+            );
+        }
+
+        // Share on LinkedIn
+
+        function shareLinkedIn() {
+            window.open(
+                "https://www.linkedin.com/sharing/share-offsite/?url=" +
+                encodeURIComponent(location.href),
+                "_blank", "noopener,noreferrer"
+            );
+        }
+
+        // Share through Email
+
+        function shareEmail() {
+            location.href = "mailto:?subject=" +
+                encodeURIComponent(document.title) +
+                "&body=" +
+                encodeURIComponent(location.href);
+        }
+
+        // Copy Website Link
+
+        async function copyLink() {
+            try {
+                await navigator.clipboard.writeText(location.href);
+                alert("Link copied!");
+            } catch (error) {
+                alert("Copy the URL from the address bar.");
+            }
+        }
+
+        // More Sharing Options
+
+        async function moreShare() {
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: document.title,
+                        url: location.href
+                    });
+                } catch (error) {
+                    if (error.name !== "AbortError") {
+                        copyLink();
+                    }
+                }
+            } else {
+                copyLink();
+            }
+        }
+
+        // Contact Form Submission
+
+        document.getElementById("f").onsubmit = function (ev) {
+
+            ev.preventDefault();
+
+            var d = new FormData(this);
+
+            location.href = "mailto:trunalhile8@gmail.com?subject="
+
+                + encodeURIComponent(
+                    "Linux blog question from " + d.get("n")
+                )
+
+                + "&body="
+
+                + encodeURIComponent(
+                    d.get("m") + "\n\nReply to: " + d.get("e")
+                );
+
+        };
+
+    </script>
+
+</body>
+
+</html>
