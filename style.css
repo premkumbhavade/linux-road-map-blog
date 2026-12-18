@@ -235,6 +235,8 @@ main h2 {
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
+    padding:0%;
+    line-height: 1;
 }
 
 
